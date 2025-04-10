@@ -6,6 +6,14 @@ npm install -g @angular/cli
 ## Check Current Version
 ```
 ng version
+
+OR
+
+ng --version
+
+OR
+
+ng v
 ```
 
 ## Check All Available Angular Versions
