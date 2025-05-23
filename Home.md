@@ -1,1 +1,2 @@
-Welcome to the MyClass-Angular wiki!
+## References:
+1. https://github.com/angular/angular-cli
